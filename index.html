@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ServiceIn — Eliminación de cuenta</title>
+  <style>
+    :root {
+      --bg: #0c0c0f;
+      --surface: #17171d;
+      --ink: #f5f5f7;
+      --ink-2: #c7c7cf;
+      --ink-3: #8a8a94;
+      --line: #26262e;
+      --purple: #b28cf5;
+      --lime: #c8f06a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      padding: 40px 20px;
+      min-height: 100vh;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 40px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--line);
+    }
+    .logo {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: var(--purple);
+      display: grid;
+      place-items: center;
+      color: var(--bg);
+      font-weight: 700;
+      font-size: 18px;
+    }
+    .brand { font-size: 20px; font-weight: 600; }
+    h1 {
+      font-size: 32px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      letter-spacing: -0.02em;
+    }
+    .lead {
+      color: var(--ink-2);
+      font-size: 15px;
+      margin-bottom: 32px;
+    }
+    h2 {
+      font-size: 18px;
+      font-weight: 600;
+      margin-top: 32px;
+      margin-bottom: 12px;
+      color: var(--ink);
+    }
+    p { color: var(--ink-2); margin-bottom: 12px; font-size: 15px; }
+    ol, ul { color: var(--ink-2); padding-left: 22px; margin-bottom: 12px; }
+    li { margin-bottom: 8px; font-size: 15px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin: 16px 0;
+    }
+    a {
+      color: var(--purple);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    a:hover { text-decoration: underline; }
+    code {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-family: 'SF Mono', Menlo, monospace;
+      font-size: 13px;
+      color: var(--lime);
+    }
+    footer {
+      margin-top: 48px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+      color: var(--ink-3);
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">S</div>
+      <div class="brand">ServiceIn</div>
+    </header>
+
+    <h1>Eliminación de cuenta y datos</h1>
+    <p class="lead">
+      Si querés solicitar la eliminación de tu cuenta de ServiceIn y los datos asociados, seguí los pasos a continuación.
+    </p>
+
+    <h2>Cómo solicitar la eliminación</h2>
+    <div class="card">
+      <ol>
+        <li>
+          Enviá un email a
+          <a href="mailto:servicein@serviceintips.com">servicein@serviceintips.com</a>
+          desde la dirección con la que te registraste en la aplicación.
+        </li>
+        <li>
+          Usá como asunto: <code>Eliminar cuenta</code>
+        </li>
+        <li>
+          Incluí en el cuerpo del mensaje tu nombre completo y, si sos empleado, el restaurante al que pertenecés.
+        </li>
+      </ol>
+      <p style="margin-top: 12px; margin-bottom: 0;">
+        Procesamos los pedidos dentro de los <strong>7 días hábiles</strong> posteriores a la solicitud. Te confirmamos por email cuando la eliminación esté completa.
+      </p>
+    </div>
+
+    <h2>Qué datos eliminamos</h2>
+    <ul>
+      <li>Datos personales: nombre, apellido, email, teléfono, cédula de identidad</li>
+      <li>Credenciales de acceso y número de cuenta bancaria asociado</li>
+      <li>Historial de propinas acumuladas y retiros</li>
+      <li>Si sos restaurante: datos del establecimiento, historial de cierres y empleados asociados</li>
+      <li>Preferencias y configuración de la cuenta</li>
+    </ul>
+
+    <h2>Qué datos retenemos y por cuánto tiempo</h2>
+    <p>
+      Ciertos datos se conservan por razones legales, contables o de prevención de fraude, aun después de la eliminación de la cuenta:
+    </p>
+    <ul>
+      <li>
+        <strong>Registros de transacciones y pagos:</strong> retenidos por <strong>5 años</strong>,
+        según exige la normativa fiscal y contable vigente en Uruguay.
+      </li>
+      <li>
+        <strong>Registros de seguridad y prevención de fraude:</strong> retenidos por hasta <strong>2 años</strong>.
+      </li>
+    </ul>
+    <p>
+      Estos registros se anonimizan en la medida de lo posible para que no permitan identificar personalmente al usuario una vez eliminada la cuenta.
+    </p>
+
+    <h2>Contacto</h2>
+    <p>
+      Para cualquier consulta sobre esta política o sobre tus datos, escribinos a
+      <a href="mailto:servicein@serviceintips.com">servicein@serviceintips.com</a>.
+    </p>
+
+    <footer>
+      ServiceIn · Última actualización: abril 2026
+    </footer>
+  </div>
+</body>
+</html>
